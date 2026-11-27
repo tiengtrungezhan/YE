@@ -43,7 +43,7 @@ RADICAL_DICT = {
     "几": "Kỷ (bàn nhỏ)", "刀": "Đao (dao)", "刂": "Đao (dao)", "十": "Thập (mười)",
     "又": "Hựu (lại)", "子": "Tử (con)", "小": "Tiểu (nhỏ)", "工": "Công (thợ)",
     "巾": "Cân (khăn)", "干": "Can", "弓": "Cung (cung)", "方": "Phương (hướng)",
-    "白": "Bạch (trắng)"
+    "白": "Bạch (trắng)", "比": "Tỉ (so sánh)", "片": "Phiến (mảnh, tấm)", "禸": "Nhựu (vết chân)", "耂": "Lão (già)", "曰": "Viết (nói)", "阝": "Phụ (gò đất)", "钅": "Kim (kim loại)"
 }
 
 def get_hanzi_details_dict(vocab_list):
@@ -162,6 +162,66 @@ def get_hanzi_details_dict(vocab_list):
                     elif char in "走": radical = "走"; strokes = 7
                     elif char in "酒": radical = "酉"; strokes = 10
                     elif char in "店": radical = "广"; strokes = 8
+                    elif char in "从": radical = "人"; strokes = 4
+                    elif char in "往": radical = "彳"; strokes = 8
+                    elif char in "篮": radical = "竹"; strokes = 16
+                    elif char in "球": radical = "王"; strokes = 11
+                    elif char in "运": radical = "辶"; strokes = 7
+                    elif char in "动": radical = "力"; strokes = 6
+                    elif char in "踢": radical = "足"; strokes = 15
+                    elif char in "足": radical = "足"; strokes = 7
+                    elif char in "泳": radical = "氵"; strokes = 8
+                    elif char in "始": radical = "女"; strokes = 8
+                    elif char in "表": radical = "衣"; strokes = 8
+                    elif char in "左": radical = "工"; strokes = 5
+                    elif char in "比": radical = "比"; strokes = 4
+                    elif char in "右": radical = "口"; strokes = 5
+                    elif char in "记": radical = "讠"; strokes = 5
+                    elif char in "情": radical = "忄"; strokes = 11
+                    elif char in "片": radical = "片"; strokes = 4
+                    elif char in "虽": radical = "口"; strokes = 9
+                    elif char in "然": radical = "灬"; strokes = 12
+                    elif char in "花": radical = "艹"; strokes = 7
+                    elif char in "馆": radical = "饣"; strokes = 11
+                    elif char in "坏": radical = "土"; strokes = 7
+                    elif char in "旁": radical = "方"; strokes = 10
+                    elif char in "孩": radical = "子"; strokes = 9
+                    elif char in "门": radical = "门"; strokes = 3
+                    elif char in "口": radical = "口"; strokes = 3
+                    elif char in "咖": radical = "口"; strokes = 8
+                    elif char in "啡": radical = "口"; strokes = 11
+                    elif char in "离": radical = "禸"; strokes = 10
+                    elif char in "近": radical = "辶"; strokes = 7
+                    elif char in "路": radical = "足"; strokes = 13
+                    elif char in "周": radical = "口"; strokes = 8
+                    elif char in "笔": radical = "竹"; strokes = 10
+                    elif char in "考": radical = "耂"; strokes = 6
+                    elif char in "词": radical = "讠"; strokes = 7
+                    elif char in "笑": radical = "竹"; strokes = 10
+                    elif char in "头": radical = "大"; strokes = 5
+                    elif char in "疼": radical = "疒"; strokes = 10
+                    elif char in "常": radical = "巾"; strokes = 11
+                    elif char in "着": radical = "目"; strokes = 11
+                    elif char in "慢": radical = "忄"; strokes = 14
+                    elif char in "身": radical = "身"; strokes = 7
+                    elif char in "体": radical = "亻"; strokes = 7
+                    elif char in "最": radical = "曰"; strokes = 12
+                    elif char in "晴": radical = "日"; strokes = 12
+                    elif char in "阴": radical = "阝"; strokes = 6
+                    elif char in "地": radical = "土"; strokes = 6
+                    elif char in "铁": radical = "钅"; strokes = 10
+                    elif char in "楼": radical = "木"; strokes = 13
+                    elif char in "希": radical = "巾"; strokes = 7
+                    elif char in "望": radical = "月"; strokes = 11
+                    elif char in "告": radical = "口"; strokes = 7
+                    elif char in "诉": radical = "讠"; strokes = 7
+                    elif char in "位": radical = "亻"; strokes = 7
+                    elif char in "眼": radical = "目"; strokes = 11
+                    elif char in "睛": radical = "目"; strokes = 13
+                    elif char in "跳": radical = "足"; strokes = 13
+                    elif char in "票": radical = "示"; strokes = 11
+                    elif char in "像": radical = "亻"; strokes = 13
+                    elif char in "鸟": radical = "鸟"; strokes = 5
 
                     details[char] = {
                         "strokes": strokes,
@@ -556,6 +616,613 @@ def get_lesson_sentences(lesson_id, vocab_list):
                 "cn": "这家酒店离车站很近。",
                 "vn": "Khách sạn này cách bến xe rất gần.",
                 "phrases": ["这家酒店", "离车站", "很近。"]
+            }
+        ]
+    if lesson_id == 7:
+        return [
+            {
+                "cn": "从上小学开始，我每天都跟爸爸去公园打球。",
+                "vn": "Từ khi bắt đầu học tiểu học, ngày nào tôi cũng cùng bố đi công viên đánh bóng.",
+                "phrases": ["从上小学开始，", "我每天都", "跟爸爸", "去公园打球。"]
+            },
+            {
+                "cn": "你怎么一下课就往外跑？",
+                "vn": "Sao bạn vừa tan học đã chạy ra ngoài thế?",
+                "phrases": ["你怎么", "一下课就", "往外跑？"]
+            },
+            {
+                "cn": "我跑得不快，也不太喜欢跑步。",
+                "vn": "Tôi chạy không nhanh, cũng không thích chạy bộ lắm.",
+                "phrases": ["我跑得不快，", "也不太", "喜欢跑步。"]
+            },
+            {
+                "cn": "我跟同学约好了，一起去打篮球。",
+                "vn": "Tôi hẹn với bạn học rồi, cùng đi chơi bóng rổ.",
+                "phrases": ["我跟同学", "约好了，", "一起去", "打篮球。"]
+            },
+            {
+                "cn": "你是不是很喜欢打篮球？",
+                "vn": "Có phải bạn rất thích chơi bóng rổ không?",
+                "phrases": ["你是不是", "很喜欢", "打篮球？"]
+            },
+            {
+                "cn": "我爸爸特别爱运动。",
+                "vn": "Bố tôi đặc biệt thích vận động.",
+                "phrases": ["我爸爸", "特别", "爱运动。"]
+            },
+            {
+                "cn": "我还喜欢踢足球。",
+                "vn": "Tôi còn thích đá bóng.",
+                "phrases": ["我还", "喜欢", "踢足球。"]
+            },
+            {
+                "cn": "一到星期天就跟朋友们去踢球。",
+                "vn": "Hễ đến Chủ nhật là đi đá bóng với bạn bè.",
+                "phrases": ["一到星期天", "就跟朋友们", "去踢球。"]
+            },
+            {
+                "cn": "我喜欢打篮球。",
+                "vn": "Tôi thích chơi bóng rổ.",
+                "phrases": ["我", "喜欢", "打篮球。"]
+            },
+            {
+                "cn": "我踢得还可以。",
+                "vn": "Tôi đá cũng tạm được.",
+                "phrases": ["我", "踢得", "还可以。"]
+            },
+            {
+                "cn": "我每周末都跑步。",
+                "vn": "Cuối tuần nào tôi cũng chạy bộ.",
+                "phrases": ["我", "每周末都", "跑步。"]
+            },
+            {
+                "cn": "我不会游泳。",
+                "vn": "Tôi không biết bơi.",
+                "phrases": ["我", "不会", "游泳。"]
+            },
+            {
+                "cn": "我游泳游得不快。",
+                "vn": "Tôi bơi không nhanh.",
+                "phrases": ["我游泳", "游得", "不快。"]
+            },
+            {
+                "cn": "我的爱好是旅游。",
+                "vn": "Sở thích của tôi là du lịch.",
+                "phrases": ["我的爱好", "是", "旅游。"]
+            },
+            {
+                "cn": "我从八岁开始学中文。",
+                "vn": "Tôi bắt đầu học tiếng Trung từ năm 8 tuổi.",
+                "phrases": ["我从八岁", "开始", "学中文。"]
+            }
+        ]
+    if lesson_id == 8:
+        return [
+            {
+                "cn": "这两块手表怎么样？",
+                "vn": "Hai chiếc đồng hồ đeo tay này thế nào?",
+                "phrases": ["这两块", "手表", "怎么样？"]
+            },
+            {
+                "cn": "左边的书包是我的。",
+                "vn": "Chiếc cặp sách ở bên trái là của tôi.",
+                "phrases": ["左边的", "书包", "是我的。"]
+            },
+            {
+                "cn": "今年的冬天比去年的冷得多。",
+                "vn": "Mùa đông năm nay lạnh hơn năm ngoái nhiều.",
+                "phrases": ["今年的冬天", "比去年的", "冷得多。"]
+            },
+            {
+                "cn": "我也觉得左边的比右边的好看。",
+                "vn": "Tôi cũng thấy cái bên trái đẹp hơn cái bên phải.",
+                "phrases": ["我也觉得", "左边的", "比右边的好看。"]
+            },
+            {
+                "cn": "我记得你是在美国上大学的。",
+                "vn": "Tôi nhớ bạn học đại học ở Mỹ.",
+                "phrases": ["我记得", "你是在美国", "上大学的。"]
+            },
+            {
+                "cn": "女孩子都喜欢看爱情片。",
+                "vn": "Con gái đều thích xem phim tình cảm.",
+                "phrases": ["女孩子", "都喜欢看", "爱情片。"]
+            },
+            {
+                "cn": "我看网上说这个电影比那个爱情片更有意思。",
+                "vn": "Tôi xem trên mạng thấy nói bộ phim này hay hơn bộ phim tình cảm kia.",
+                "phrases": ["我看网上说", "这个电影", "比那个爱情片", "更有意思。"]
+            },
+            {
+                "cn": "这是菜单，请点菜。",
+                "vn": "Đây là thực đơn, mời gọi món.",
+                "phrases": ["这是菜单，", "请点菜。"]
+            },
+            {
+                "cn": "虽然这部电影不太有意思，但是我还想看。",
+                "vn": "Tuy bộ phim này không hay lắm, nhưng tôi vẫn muốn xem.",
+                "phrases": ["虽然这部电影", "不太有意思，", "但是我还想看。"]
+            },
+            {
+                "cn": "虽然妻子忘了今天是自己的生日，但是丈夫记得。",
+                "vn": "Tuy người vợ quên mất hôm nay là sinh nhật mình, nhưng người chồng vẫn nhớ.",
+                "phrases": ["虽然妻子忘了", "今天是自己的生日，", "但是丈夫记得。"]
+            },
+            {
+                "cn": "今天花了不少钱吧？",
+                "vn": "Hôm nay tiêu không ít tiền nhỉ?",
+                "phrases": ["今天", "花了", "不少钱吧？"]
+            },
+            {
+                "cn": "我忘了今天是我妻子的生日。",
+                "vn": "Tôi quên mất hôm nay là sinh nhật vợ tôi.",
+                "phrases": ["我忘了", "今天是", "我妻子的生日。"]
+            },
+            {
+                "cn": "我丈夫在饭馆当厨师。",
+                "vn": "Chồng tôi làm đầu bếp ở nhà hàng.",
+                "phrases": ["我丈夫", "在饭馆", "当厨师。"]
+            },
+            {
+                "cn": "我请你去饭馆吃饭。",
+                "vn": "Tôi mời bạn đi nhà hàng ăn cơm.",
+                "phrases": ["我请你", "去饭馆", "吃饭。"]
+            }
+        ]
+    if lesson_id == 9:
+        return [
+            {
+                "cn": "我的手机坏了，我想去买一个新手机。",
+                "vn": "Điện thoại của tôi hỏng rồi, tôi muốn đi mua một chiếc điện thoại mới.",
+                "phrases": ["我的手机坏了，", "我想去买", "一个新手机。"]
+            },
+            {
+                "cn": "学校旁边有一个饭馆，那里的菜很好吃。",
+                "vn": "Bên cạnh trường học có một nhà hàng, món ăn ở đó rất ngon.",
+                "phrases": ["学校旁边", "有一个饭馆，", "那里的菜", "很好吃。"]
+            },
+            {
+                "cn": "旁边那个男孩儿是我的弟弟。",
+                "vn": "Cậu bé ở bên cạnh kia là em trai của tôi.",
+                "phrases": ["旁边那个", "男孩儿", "是我的弟弟。"]
+            },
+            {
+                "cn": "我觉得这样很好，我们一起去吧。",
+                "vn": "Tôi thấy như thế này rất tốt, chúng ta cùng đi đi.",
+                "phrases": ["我觉得", "这样很好，", "我们一起去吧。"]
+            },
+            {
+                "cn": "我哥哥的个子很高。",
+                "vn": "Vóc dáng của anh trai tôi rất cao.",
+                "phrases": ["我哥哥的", "个子", "很高。"]
+            },
+            {
+                "cn": "今天天气那么冷，我们打车去吧。",
+                "vn": "Hôm nay thời tiết lạnh như thế, chúng ta bắt taxi đi đi.",
+                "phrases": ["今天天气", "那么冷，", "我们打车去吧。"]
+            },
+            {
+                "cn": "那个男孩儿的个子比我哥哥还高。",
+                "vn": "Cậu bé kia cao hơn cả anh trai tôi.",
+                "phrases": ["那个男孩儿的", "个子", "比我哥哥还高。"]
+            },
+            {
+                "cn": "我在学校门口等你一会儿。",
+                "vn": "Tôi đợi bạn một lát ở cổng trường nhé.",
+                "phrases": ["我在", "学校门口", "等你一会儿。"]
+            },
+            {
+                "cn": "我想去旁边那个店买一杯咖啡。",
+                "vn": "Tôi muốn đi quán bên cạnh kia mua một ly cà phê.",
+                "phrases": ["我想去", "旁边那个店", "买一杯咖啡。"]
+            },
+            {
+                "cn": "我家离公司不远，坐公交车二十分钟就到了。",
+                "vn": "Nhà tôi cách công ty không xa, đi xe buýt 20 phút là tới rồi.",
+                "phrases": ["我家离公司不远，", "坐公交车", "二十分钟就到了。"]
+            },
+            {
+                "cn": "学校离我家很近，我每天走路去上课。",
+                "vn": "Trường học cách nhà tôi rất gần, ngày nào tôi cũng đi bộ đi học.",
+                "phrases": ["学校离我家很近，", "我每天", "走路去上课。"]
+            },
+            {
+                "cn": "酒店离车站很近，我们走路过去吧。",
+                "vn": "Khách sạn cách bến xe rất gần, chúng ta đi bộ sang đó đi.",
+                "phrases": ["酒店离车站很近，", "我们走路", "过去吧。"]
+            },
+            {
+                "cn": "我每周都跟朋友一起去打篮球。",
+                "vn": "Tuần nào tôi cũng cùng bạn đi chơi bóng rổ.",
+                "phrases": ["我每周都", "跟朋友一起", "去打篮球。"]
+            }
+        ]
+    if lesson_id == 10:
+        return [
+            {
+                "cn": "明天就要开学了，我准备好了书包和本子。",
+                "vn": "Ngày mai sắp khai giảng rồi, tôi đã chuẩn bị xong cặp sách và vở.",
+                "phrases": ["明天就要", "开学了，", "我准备好了", "书包和本子。"]
+            },
+            {
+                "cn": "天气有点儿热，请打开门吧。",
+                "vn": "Thời tiết hơi nóng một chút, xin hãy mở cửa ra đi.",
+                "phrases": ["天气有点儿热，", "请打开门吧。"]
+            },
+            {
+                "cn": "那个男孩儿坐在我的后面。",
+                "vn": "Cậu bé kia ngồi ở phía sau tôi.",
+                "phrases": ["那个男孩儿", "坐在", "我的后面。"]
+            },
+            {
+                "cn": "我的笔坏了，我要去商店买新笔。",
+                "vn": "Bút của tôi hỏng rồi, tôi phải đi cửa hàng mua bút mới.",
+                "phrases": ["我的笔坏了，", "我要去商店", "买新笔。"]
+            },
+            {
+                "cn": "你能帮我买一杯咖啡吗？",
+                "vn": "Bạn có thể giúp tôi mua một ly cà phê không?",
+                "phrases": ["你能帮我", "买一杯", "咖啡吗？"]
+            },
+            {
+                "cn": "下个周有汉语考试，我每天都在学习。",
+                "vn": "Tuần sau có kỳ thi tiếng Hán, ngày nào tôi cũng đang học.",
+                "phrases": ["下个周", "有汉语考试，", "我每天", "都在学习。"]
+            },
+            {
+                "cn": "这个中文词是什么意思，你懂吗？",
+                "vn": "Từ tiếng Trung này có nghĩa là gì, bạn hiểu không?",
+                "phrases": ["这个中文词", "是什么意思，", "你懂吗？"]
+            },
+            {
+                "cn": "桌子上有一个黑色的本子。",
+                "vn": "Trên bàn có một quyển vở màu đen.",
+                "phrases": ["桌子上", "有一个", "黑色的本子。"]
+            },
+            {
+                "cn": "不好意思，这个汉字我写错了。",
+                "vn": "Ngại quá, chữ Hán này tôi viết sai rồi.",
+                "phrases": ["不好意思，", "这个汉字", "我写错了。"]
+            },
+            {
+                "cn": "今天的考试题很多，我没做完。",
+                "vn": "Đề thi hôm nay rất nhiều, tôi chưa làm xong.",
+                "phrases": ["今天的", "考试题很多，", "我没做完。"]
+            },
+            {
+                "cn": "我们是坐公交车去，还是走路去？",
+                "vn": "Chúng ta đi bằng xe buýt hay là đi bộ?",
+                "phrases": ["我们是", "坐公交车去，", "还是", "走路去？"]
+            },
+            {
+                "cn": "昨天的汉语考试你考得怎么样？",
+                "vn": "Kỳ thi tiếng Hán hôm qua bạn thi thế nào?",
+                "phrases": ["昨天的", "汉语考试", "你考得怎么样？"]
+            },
+            {
+                "cn": "快要考试了，我们一起去书店买书吧。",
+                "vn": "Sắp thi rồi, chúng ta cùng đi hiệu sách mua sách đi.",
+                "phrases": ["快要考试了，", "我们一起去", "书店买书吧。"]
+            },
+            {
+                "cn": "小男孩儿看见那个礼物，高兴地笑了。",
+                "vn": "Cậu bé nhìn thấy món quà đó, vui vẻ cười lên.",
+                "phrases": ["小男孩儿", "看见那个礼物，", "高兴地笑了。"]
+            }
+        ]
+    if lesson_id == 11:
+        return [
+            {
+                "cn": "我有点儿头疼，今天不想去上班了。",
+                "vn": "Tôi hơi đau đầu, hôm nay không muốn đi làm nữa.",
+                "phrases": ["我有点儿", "头疼，", "今天不想", "去上班了。"]
+            },
+            {
+                "cn": "我昨天晚上没睡好，今天头很疼。",
+                "vn": "Tối qua tôi ngủ không ngon, hôm nay đầu rất đau.",
+                "phrases": ["我昨天晚上", "没睡好，", "今天头很疼。"]
+            },
+            {
+                "cn": "我经常和朋友一起去运动。",
+                "vn": "Tôi thường xuyên cùng bạn đi tập thể thao.",
+                "phrases": ["我经常", "和朋友一起", "去运动。"]
+            },
+            {
+                "cn": "我的手有点儿疼，不能动。",
+                "vn": "Tay của tôi hơi đau, không cử động được.",
+                "phrases": ["我的手", "有点儿疼，", "不能动。"]
+            },
+            {
+                "cn": "他在门口笑着等我们。",
+                "vn": "Anh ấy đang cười đợi chúng tôi ở cổng.",
+                "phrases": ["他在门口", "笑着", "等我们。"]
+            },
+            {
+                "cn": "我去医院的路上看见了一个药店。",
+                "vn": "Trên đường đi bệnh viện tôi nhìn thấy một hiệu thuốc.",
+                "phrases": ["我去医院的", "路上", "看见了一个药店。"]
+            },
+            {
+                "cn": "路上车太多了，公交车开得很慢。",
+                "vn": "Trên đường nhiều xe quá, xe buýt chạy rất chậm.",
+                "phrases": ["路上车太多了，", "公交车", "开得很慢。"]
+            },
+            {
+                "cn": "外边那么冷，快进房间喝杯茶吧。",
+                "vn": "Bên ngoài lạnh như thế, mau vào phòng uống tách trà đi.",
+                "phrases": ["外边那么冷，", "快进房间", "喝杯茶吧。"]
+            },
+            {
+                "cn": "医生让我每天吃三次药，多喝水。",
+                "vn": "Bác sĩ bảo tôi mỗi ngày uống thuốc ba lần, uống nhiều nước.",
+                "phrases": ["医生让我", "每天吃三次药，", "多喝水。"]
+            },
+            {
+                "cn": "经常运动对身体很好。",
+                "vn": "Thường xuyên vận động rất tốt cho sức khỏe.",
+                "phrases": ["经常运动", "对身体", "很好。"]
+            },
+            {
+                "cn": "我生病时，妈妈经常帮我做饭。",
+                "vn": "Lúc tôi bị ốm, mẹ thường xuyên giúp tôi nấu cơm.",
+                "phrases": ["我生病时，", "妈妈经常", "帮我做饭。"]
+            },
+            {
+                "cn": "我最喜欢吃的菜是北京烤鸭。",
+                "vn": "Món ăn tôi thích ăn nhất là vịt quay Bắc Kinh.",
+                "phrases": ["我最喜欢", "吃的菜是", "北京烤鸭。"]
+            },
+            {
+                "cn": "医院旁边有一个大药店，我进去买药。",
+                "vn": "Bên cạnh bệnh viện có một hiệu thuốc lớn, tôi vào mua thuốc.",
+                "phrases": ["医院旁边", "有一个大药店，", "我进去买药。"]
+            }
+        ]
+    if lesson_id == 12:
+        return [
+            {
+                "cn": "我今天有很多事情要做，不能出去玩了。",
+                "vn": "Hôm nay tôi có rất nhiều việc phải làm, không thể ra ngoài chơi được rồi.",
+                "phrases": ["我今天", "有很多事情要做，", "不能出去玩了。"]
+            },
+            {
+                "cn": "今天天晴了，我们一起去踢足球吧。",
+                "vn": "Hôm nay trời nắng rồi, chúng ta cùng đi đá bóng đi.",
+                "phrases": ["今天天晴了，", "我们一起去", "踢足球吧。"]
+            },
+            {
+                "cn": "我正准备去饭馆吃饭呢，你就来了。",
+                "vn": "Tôi đang chuẩn bị đi nhà hàng ăn cơm thì bạn liền tới rồi.",
+                "phrases": ["我正准备", "去饭馆吃饭呢，", "你就来了。"]
+            },
+            {
+                "cn": "外面正在下雪，我们不要出去了。",
+                "vn": "Bên ngoài đang có tuyết rơi, chúng ta đừng ra ngoài nữa.",
+                "phrases": ["外面正在下雪，", "我们不要", "出去了。"]
+            },
+            {
+                "cn": "今天天气有点儿阴，快要下雨了。",
+                "vn": "Thời tiết hôm nay hơi âm u, sắp mưa rồi.",
+                "phrases": ["今天天气", "有点儿阴，", "快要下雨了。"]
+            },
+            {
+                "cn": "我从小就非常喜欢游泳和跑步。",
+                "vn": "Từ nhỏ tôi đã vô cùng thích bơi lội và chạy bộ.",
+                "phrases": ["我从小就", "非常喜欢", "游泳和跑步。"]
+            },
+            {
+                "cn": "我每天坐地铁去公司上班。",
+                "vn": "Ngày nào tôi cũng đi tàu điện ngầm đến công ty làm việc.",
+                "phrases": ["我每天", "坐地铁", "去公司上班。"]
+            },
+            {
+                "cn": "这个楼旁边是一个很大的商场。",
+                "vn": "Bên cạnh tòa nhà này là một trung tâm thương mại rất lớn.",
+                "phrases": ["这个楼旁边", "是一个", "很大的商场。"]
+            },
+            {
+                "cn": "地铁站离我家很近，走路五分钟就到了。",
+                "vn": "Ga tàu điện ngầm cách nhà tôi rất gần, đi bộ 5 phút là tới rồi.",
+                "phrases": ["地铁站", "离我家很近，", "走路五分钟就到了。"]
+            },
+            {
+                "cn": "小时候，我经常和哥哥一起去踢球。",
+                "vn": "Hồi nhỏ, tôi thường xuyên cùng anh trai đi đá bóng.",
+                "phrases": ["小时候，", "我经常", "和哥哥一起去踢球。"]
+            },
+            {
+                "cn": "这里的风景好漂亮啊。",
+                "vn": "Phong cảnh ở đây đẹp quá đi mất!",
+                "phrases": ["这里的", "风景", "好漂亮啊。"]
+            }
+        ]
+    if lesson_id == 13:
+        return [
+            {
+                "cn": "快要过新年了，我给爸爸妈妈准备了礼物。",
+                "vn": "Sắp đón năm mới rồi, tôi đã chuẩn bị quà cho bố mẹ.",
+                "phrases": ["快要过新年了，", "我给爸爸妈妈", "准备了礼物。"]
+            },
+            {
+                "cn": "中文老师教我们写汉字，她教得很好。",
+                "vn": "Cô giáo tiếng Trung dạy chúng tôi viết chữ Hán, cô ấy dạy rất giỏi.",
+                "phrases": ["中文老师", "教我们写汉字，", "她教得很好。"]
+            },
+            {
+                "cn": "弟弟给妈妈买了一些花。",
+                "vn": "Em trai mua một ít hoa tặng mẹ.",
+                "phrases": ["弟弟", "给妈妈", "买了一些花。"]
+            },
+            {
+                "cn": "我希望明年能去中国旅游。",
+                "vn": "Tôi hy vọng năm sau có thể đi Trung Quốc du lịch.",
+                "phrases": ["我希望", "明年能去", "中国旅游。"]
+            },
+            {
+                "cn": "桌子上面有我的手表和书包。",
+                "vn": "Bên trên bàn có đồng hồ đeo tay và cặp sách của tôi.",
+                "phrases": ["桌子上面", "有我的", "手表和书包。"]
+            },
+            {
+                "cn": "请问，洗手间在饭馆的左边还是右边？",
+                "vn": "Xin hỏi, nhà vệ sinh ở bên trái hay bên phải nhà hàng vậy?",
+                "phrases": ["请问，", "洗手间在饭馆的", "左边还是右边？"]
+            },
+            {
+                "cn": "书包里面有很多本子和笔。",
+                "vn": "Bên trong cặp sách có rất nhiều vở và bút.",
+                "phrases": ["书包里面", "有很多", "本子和笔。"]
+            },
+            {
+                "cn": "妈妈给我买了很多漂亮的笔。",
+                "vn": "Mẹ mua cho tôi rất nhiều bút đẹp.",
+                "phrases": ["妈妈给我", "买了很多", "漂亮的笔。"]
+            },
+            {
+                "cn": "天那么阴，下午可能会下雨。",
+                "vn": "Trời âm u như thế, buổi chiều có lẽ sẽ mưa.",
+                "phrases": ["天那么阴，", "下午可能", "会下雨。"]
+            },
+            {
+                "cn": "我晚上经常上网看电影。",
+                "vn": "Buổi tối tôi thường xuyên lên mạng xem phim.",
+                "phrases": ["我晚上", "经常上网", "看电影。"]
+            },
+            {
+                "cn": "不要那样做，对身体不好。",
+                "vn": "Đừng làm như vậy, không tốt cho sức khỏe đâu.",
+                "phrases": ["不要那样做，", "对身体", "不好。"]
+            },
+            {
+                "cn": "明天去不去游泳，请你告诉我。",
+                "vn": "Ngày mai có đi bơi hay không, xin bạn hãy nói cho tôi biết.",
+                "phrases": ["明天去不去游泳，", "请你", "告诉我。"]
+            },
+            {
+                "cn": "我们班今天有六位同学请假。",
+                "vn": "Lớp chúng tôi hôm nay có sáu bạn học sinh xin nghỉ phép.",
+                "phrases": ["我们班", "今天有六位同学", "请假。"]
+            }
+        ]
+    if lesson_id == 14:
+        return [
+            {
+                "cn": "那个男孩儿正站在学校门口呢。",
+                "vn": "Cậu bé kia đang đứng ở cổng trường đấy.",
+                "phrases": ["那个男孩儿", "正站在", "学校门口呢。"]
+            },
+            {
+                "cn": "过年时，我经常跟奶奶一起包饺子。",
+                "vn": "Lúc đón Tết, tôi thường xuyên cùng bà nội gói sủi cảo.",
+                "phrases": ["过年时，", "我经常跟奶奶", "一起包饺子。"]
+            },
+            {
+                "cn": "一个人过年太没意思了，你来我家过年吧。",
+                "vn": "Một mình ăn Tết chán quá đi mất, bạn đến nhà tôi ăn Tết đi.",
+                "phrases": ["一个人过年", "太没意思了，", "你来我家过年吧。"]
+            },
+            {
+                "cn": "这个电影真没意思，我们出去打球吧。",
+                "vn": "Bộ phim này thật vô vị, chúng ta ra ngoài chơi bóng đi.",
+                "phrases": ["这个电影", "真没意思，", "我们出去打球吧。"]
+            },
+            {
+                "cn": "那位女士是我们班的新中文老师。",
+                "vn": "Vị nữ kia là cô giáo tiếng Trung mới của lớp chúng tôi.",
+                "phrases": ["那位女士", "是我们班的", "新中文老师。"]
+            },
+            {
+                "cn": "前面那个白色的楼就是地铁站。",
+                "vn": "Tòa nhà màu trắng ở phía trước kia chính là ga tàu điện ngầm.",
+                "phrases": ["前面那个", "白色的楼", "就是地铁站。"]
+            },
+            {
+                "cn": "我爸爸妈妈在医院旁边买了一个新房子。",
+                "vn": "Bố mẹ tôi đã mua một căn nhà mới ở bên cạnh bệnh viện.",
+                "phrases": ["我爸爸妈妈", "在医院旁边", "买了一个新房子。"]
+            },
+            {
+                "cn": "那几个小孩儿正在前面踢足球呢。",
+                "vn": "Mấy đứa trẻ kia đang đá bóng ở phía trước đấy.",
+                "phrases": ["那几个小孩儿", "正在前面", "踢足球呢。"]
+            },
+            {
+                "cn": "那个穿红色衣服的女孩儿很漂亮。",
+                "vn": "Cô bé mặc bộ quần áo màu đỏ kia rất xinh đẹp.",
+                "phrases": ["那个穿红色衣服的", "女孩儿", "很漂亮。"]
+            },
+            {
+                "cn": "请问，那位先生姓什么？",
+                "vn": "Xin hỏi, vị tiên sinh kia họ gì vậy?",
+                "phrases": ["请问，", "那位先生", "姓什么？"]
+            },
+            {
+                "cn": "我妹妹的眼睛很大，很漂亮。",
+                "vn": "Đôi mắt của em gái tôi rất to, rất đẹp.",
+                "phrases": ["我妹妹的", "眼睛很大，", "很漂亮。"]
+            },
+            {
+                "cn": "这个女孩儿从小就喜欢唱歌和跳舞。",
+                "vn": "Cô bé này từ nhỏ đã thích ca hát và nhảy múa.",
+                "phrases": ["这个女孩儿", "从小就喜欢", "唱歌和跳舞。"]
+            }
+        ]
+    if lesson_id == 15:
+        return [
+            {
+                "cn": "请在这里写一下你的姓名和电话。",
+                "vn": "Xin hãy viết họ tên và số điện thoại của bạn ở đây một chút.",
+                "phrases": ["请在这里", "写一下", "你的姓名和电话。"]
+            },
+            {
+                "cn": "我哥哥明年要出国上大学了。",
+                "vn": "Sang năm anh trai tôi sắp ra nước ngoài học đại học rồi.",
+                "phrases": ["我哥哥", "明年要", "出国上大学了。"]
+            },
+            {
+                "cn": "我们去旅游时，我先在网上买了门票。",
+                "vn": "Lúc chúng tôi đi du lịch, tôi đã mua vé vào cửa trên mạng trước.",
+                "phrases": ["我们去旅游时，", "我先在网上", "买了门票。"]
+            },
+            {
+                "cn": "妹妹今年上高中了，她每天都很忙。",
+                "vn": "Em gái năm nay lên cấp 3 rồi, ngày nào em ấy cũng rất bận.",
+                "phrases": ["妹妹今年", "上高中了，", "她每天都很忙。"]
+            },
+            {
+                "cn": "外面很冷，你出门时多穿一件衣服吧。",
+                "vn": "Bên ngoài rất lạnh, lúc ra khỏi nhà bạn mặc thêm một chiếc áo nhé.",
+                "phrases": ["外面很冷，", "你出门时", "多穿一件衣服吧。"]
+            },
+            {
+                "cn": "请问，去火车站的路怎么走？",
+                "vn": "Xin hỏi, đường đi ga tàu hỏa đi như thế nào ạ?",
+                "phrases": ["请问，", "去火车站的路", "怎么走？"]
+            },
+            {
+                "cn": "我坐地铁去机场接我的朋友。",
+                "vn": "Tôi đi tàu điện ngầm ra sân bay đón bạn của tôi.",
+                "phrases": ["我坐地铁", "去机场", "接我的朋友。"]
+            },
+            {
+                "cn": "我已经买好去北京的机票了。",
+                "vn": "Tôi đã mua xong vé máy bay đi Bắc Kinh rồi.",
+                "phrases": ["我已经买好", "去北京的", "机票了。"]
+            },
+            {
+                "cn": "一只小鸟从房子前面飞过去了。",
+                "vn": "Một chú chim nhỏ bay vụt qua phía trước ngôi nhà.",
+                "phrases": ["一只小鸟", "从房子前面", "飞过去了。"]
+            },
+            {
+                "cn": "天那么阴，好像快要下雨了。",
+                "vn": "Trời âm u như thế, hình như sắp mưa rồi.",
+                "phrases": ["天那么阴，", "好像", "快要下雨了。"]
+            },
+            {
+                "cn": "你听，外面的小鸟正在唱歌呢！",
+                "vn": "Bạn nghe kìa, chú chim nhỏ bên ngoài đang hót đấy!",
+                "phrases": ["你听，", "外面的小鸟", "正在唱歌呢！"]
             }
         ]
     
